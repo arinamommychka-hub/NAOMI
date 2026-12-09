@@ -1,0 +1,8 @@
+{
+  "name": "Pepel Beat Studio",
+  "description": "Precision 156 BPM C-minor trap beat workstation built around NNF V2 Kick 6 and Clap 10 with matched synths, 808 glides, and zero-noise studio FX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
